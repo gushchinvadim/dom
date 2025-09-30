@@ -56,4 +56,4 @@ JavaScript-файл без атрибута async может замедлить 
 2. [Использование data-* атрибутов.](https://developer.mozilla.org/ru/docs/Web/Guide/HTML/Using_data_attributes)
 3. [Координаты в окне.](https://learn.javascript.ru/coordinates)
 4. [Element.getBoundingClientRect().](https://developer.mozilla.org/ru/docs/Web/API/Element/getBoundingClientRect)
-5. [Translating Viewport Coordinates Into Element-Local Coordinates Using Element.getBoundingClientRect().](https://www.bennadel.com/blog/3441-translating-viewport-coordinates-into-element-local-coordinates-using-element-getboundingclientrect.htm)
+5. [Translating Viewport Coordinates Into Element-Local Coordinates Using Element.getBoundingClientRect().](https://www.bennadel.com/blog/3441-translating-viewport-coordinates-into-element-local-coordinates-using-element-getboundingclientrect.htm)# dom
